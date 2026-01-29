@@ -10,7 +10,7 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] });
 export const metadata: Metadata = {
   title: 'EduPlay Arena - Interactive Gaming Platform for Teachers',
   description: 'Premium multiplayer gaming platform designed for educators to create engaging, interactive learning experiences through screen sharing.',
-  generator: 'v0.app',
+  generator: 'eduplay',
   icons: {
     icon: [
       {
