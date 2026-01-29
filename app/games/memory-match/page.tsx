@@ -266,7 +266,7 @@ export default function MemoryMatchPage() {
                     shadow-lg
                 `}
                 >
-                <span className="absolute top-1 left-1 text-[8px] md:text-[10px] font-bold text-foreground/40">
+                <span className="absolute top-1 left-1 text-sm md:text-base font-bold text-foreground/40">
                     #{card.id + 1}
                 </span>
                 {card.isFlipped || card.isMatched ? card.symbol : "?"}

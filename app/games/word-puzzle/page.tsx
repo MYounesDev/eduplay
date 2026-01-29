@@ -108,7 +108,7 @@ export default function WordPuzzlePage() {
               disabled={!!winner}
               className="h-24 w-24 text-5xl font-black bg-gradient-to-br from-primary/30 to-secondary/30 hover:from-primary/50 hover:to-secondary/50 hover:scale-110 border-4 border-primary/60 backdrop-blur-xl text-foreground shadow-2xl transition-all duration-300 relative group"
             >
-              <span className="absolute top-1 left-2 text-xs text-foreground/50 font-bold">#{index + 1}</span>
+              <span className="absolute top-1 left-2 text-sm md:text-base text-foreground/50 font-bold">#{index + 1}</span>
               {letter}
             </Button>
           ))}
@@ -123,7 +123,8 @@ export default function WordPuzzlePage() {
               placeholder="Type your answer..."
               disabled={!!winner}
               maxLength={targetWord.length}
-              className="h-24 text-center text-5xl font-black tracking-widest uppercase bg-input/50 backdrop-blur-xl border-4 border-border/50 focus:border-primary/50 focus:shadow-2xl focus:shadow-primary/30 text-foreground transition-all duration-300"
+              className="h-32 text-center !text-7xl font-black tracking-widest uppercase bg-input/50 backdrop-blur-xl border-4 border-border/50 focus:border-primary/50 focus:shadow-2xl focus:shadow-primary/30 text-foreground transition-all duration-300"
+              style={{ fontSize: '4.5rem' }}
             />
           </div>
           <div className="flex gap-4 justify-center">

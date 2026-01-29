@@ -144,7 +144,7 @@ export default function TicTacToePage() {
               `}
               disabled={!!cell || !!winner}
             >
-              <span className="absolute top-1 right-1 text-[8px] md:text-xs font-bold text-muted-foreground/40 group-hover:text-primary/60 transition-colors">
+              <span className="absolute top-1 right-1 text-sm md:text-base font-bold text-muted-foreground/40 group-hover:text-primary/60 transition-colors">
                 #{index + 1}
               </span>
               {cell}

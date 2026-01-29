@@ -152,7 +152,7 @@ export default function ConnectFourPage() {
                     disabled={!!winner || board[0][col] !== null}
                     className="aspect-square h-auto w-full bg-primary/20 hover:bg-primary/40 hover:scale-110 border-2 md:border-4 border-primary/50 text-primary-foreground font-black backdrop-blur-xl transition-all duration-300 relative group hover:shadow-2xl hover:shadow-primary/40 flex flex-col items-center justify-center p-0"
                     >
-                        <span className="text-[8px] md:text-xs absolute top-1 left-1 md:left-2 text-primary-foreground/60">#{col + 1}</span>
+                        <span className="text-xs md:text-sm absolute top-1 left-1 md:left-2 text-primary-foreground/60">#{col + 1}</span>
                         <span className="text-xl md:text-3xl">↓</span>
                     </Button>
                 ))}
